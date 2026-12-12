@@ -34,7 +34,6 @@ Slider/
 └── README.md
 ```
 
-*The structure above is illustrative; adjust it to match the actual repository.*
 
 ## Getting Started
 
