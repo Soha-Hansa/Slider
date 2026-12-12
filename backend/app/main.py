@@ -1,0 +1,32 @@
+from fastapi import FastAPI
+import logging 
+from fastapi.middleware.cors import CORSMiddleware
+from app.routers.presentation_router import router
+logging.basicConfig(level=logging.INFO)
+
+app=FastAPI()
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "http://localhost:5174",
+        "http://127.0.0.1:5174"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+    allow_credentials=True
+    
+)
+app.include_router(
+    router,
+    prefix="/api/presentations"
+)
+
+
+@app.get("/health")
+async def health():
+    return {
+        "status":"healthy",
+        "application":"Slider",
+        "message":"Slider backend is running "
+    }
