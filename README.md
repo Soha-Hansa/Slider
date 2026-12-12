@@ -1,6 +1,6 @@
 # Slider — AI Presentation Builder
 
-Slider is an AI-powered presentation builder that transforms user prompts into structured, editable PowerPoint presentations using Gemini AI.
+Slider is an AI-powered presentation builder that transforms user prompts into structured, editable PowerPoint presentations or downloadable pdf using Gemini AI.
 
 ## Features
 
@@ -10,6 +10,7 @@ Slider is an AI-powered presentation builder that transforms user prompts into s
 - **Customization:** Change presentation themes and format slide content.
 - **Autosave:** Automatically saves edits locally and restores them after refresh.
 - **PPTX Export:** Export presentations as PowerPoint files.
+- **PDF Download:** Export presentation in pdf format.
 
 ## Tech Stack
 
