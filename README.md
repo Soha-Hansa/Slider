@@ -20,6 +20,7 @@ Slider is an AI-powered presentation builder that transforms user prompts into s
 | Backend | Python, FastAPI, Pydantic |
 | AI | Google Gemini API |
 | Presentation Export | python-pptx |
+| Pdf Export | jsPDF|
 | Storage | Browser LocalStorage |
 
 ## Project Structure
